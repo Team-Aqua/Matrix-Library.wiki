@@ -4,3 +4,6 @@ http://stackoverflow.com/questions/3958735/in-ruby-is-there-a-way-to-overload-th
 
 #### User Input:
 http://stackoverflow.com/questions/15531055/two-dimensional-array-in-ruby
+
+#### General:
+http://www.dotnetperls.com/2d-array-ruby
