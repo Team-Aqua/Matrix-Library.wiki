@@ -1,0 +1,4 @@
+# Reference: 
+http://rubylearning.com/satishtalim/writing_our_own_class_in_ruby.html
+http://stackoverflow.com/questions/3958735/in-ruby-is-there-a-way-to-overload-the-initialize-constructor
+http://stackoverflow.com/questions/15531055/two-dimensional-array-in-ruby
