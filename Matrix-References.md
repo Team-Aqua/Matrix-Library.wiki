@@ -1,3 +1,6 @@
+#### CSR Matrix multiplication
+http://stackoverflow.com/questions/29598299/csr-matrix-matrix-multiplication
+
 #### Building Classes:
 http://rubylearning.com/satishtalim/writing_our_own_class_in_ruby.html
 
