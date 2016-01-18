@@ -10,3 +10,6 @@ http://www.dotnetperls.com/2d-array-ruby
 
 #### Testing Code:
 http://danwin.com/2013/03/ruby-minitest-cheat-sheet/
+
+#### Code Dev:
+http://stackoverflow.com/questions/9545613/getting-dimension-of-multidimensional-array-in-ruby
