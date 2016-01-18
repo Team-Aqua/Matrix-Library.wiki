@@ -13,3 +13,6 @@ http://danwin.com/2013/03/ruby-minitest-cheat-sheet/
 
 #### Code Dev:
 http://stackoverflow.com/questions/9545613/getting-dimension-of-multidimensional-array-in-ruby
+
+#### Samples of CSR/Sparse matrix production:
+http://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html#scipy.sparse.csr_matrix
