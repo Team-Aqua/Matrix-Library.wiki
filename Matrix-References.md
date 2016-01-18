@@ -7,6 +7,7 @@ http://stackoverflow.com/questions/15531055/two-dimensional-array-in-ruby
 
 #### General:
 http://www.dotnetperls.com/2d-array-ruby
+http://ruby-doc.org/core-2.2.0/Array.html
 
 #### Testing Code:
 http://danwin.com/2013/03/ruby-minitest-cheat-sheet/
