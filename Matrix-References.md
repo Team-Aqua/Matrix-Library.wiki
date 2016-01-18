@@ -1,6 +1,8 @@
 #### CSR Matrix multiplication
 http://stackoverflow.com/questions/29598299/csr-matrix-matrix-multiplication
 
+http://www.mathcs.emory.edu/~cheung/Courses/561/Syllabus/3-C/sparse.html
+
 #### Building Classes:
 http://rubylearning.com/satishtalim/writing_our_own_class_in_ruby.html
 
